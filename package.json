@@ -1,0 +1,27 @@
+{
+  "name": "viewer",
+  "private": true,
+  "version": "0.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "DEBUG=vite:* vite build",
+    "preview": "vite preview"
+  },
+  "dependencies": {
+    "@iconify/tailwind4": "^1.1.0",
+    "preact": "^10.27.2"
+  },
+  "devDependencies": {
+    "@iconify-json/material-symbols": "^1.2.44",
+    "@iconify/react": "^6.0.2",
+    "@preact/preset-vite": "^2.10.2",
+    "@tailwindcss/vite": "^4.1.17",
+    "@types/node": "^24.6.0",
+    "rollup-plugin-visualizer": "^6.0.5",
+    "tailwindcss": "^4.1.17",
+    "typescript": "~5.9.3",
+    "vite": "^7.1.7",
+    "vite-plugin-singlefile": "^2.3.0"
+  }
+}
